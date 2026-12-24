@@ -17,7 +17,7 @@ The swap estimate appears once ComfyUI has enough timing data. It covers charact
 
 ## Save between sessions
 
-Model weights and setup caches go to **My Drive / Model Jutsu** by default. Use the same folder on the next run to reuse those files. Enable **Save workspace media** to keep uploads, settings, and exports in Drive too.
+Model weights and setup caches go to **My Drive / Model Jutsu** by default. Use the same folder on the next run to reuse those files. The first successful setup saves the installed ComfyUI environment to Drive. Compatible runtimes restore it without reinstalling the dependencies. Enable **Save workspace media** to keep uploads, settings, and exports in Drive too.
 
 When the workspace is idle, run **Finish saving to Google Drive** before deleting the runtime. Wait for the sync confirmation.
 
