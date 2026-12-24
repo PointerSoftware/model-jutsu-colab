@@ -1,0 +1,21 @@
+# Model Jutsu Colab
+
+Run the Model Jutsu character-swap workflow in a Google Colab notebook. The workspace supports video and reference-photo uploads, Light and Dark themes, a separate browser tab, and MP4 exports.
+
+## Run in Colab
+
+1. Open [Model Jutsu Colab in Colab](https://colab.research.google.com/github/PointerSoftware/model-jutsu-colab/blob/main/Model%20Jutsu%20Colab.ipynb). You can also download the [notebook](Model%20Jutsu%20Colab.ipynb) from GitHub and upload it in Colab.
+2. Select an NVIDIA GPU runtime and run **Launch Model Jutsu**. Authorize Google Drive when prompted.
+3. Upload a source video and photos for the characters you want to swap. Describe the swap and click **Render video**.
+
+The first render downloads the required weights. The complete set takes about 60 GB of Google Drive space, and the runtime also needs enough local disk to stage the weights. A high-memory GPU runtime is recommended. For a quick check, try **480p · Draft** at a short duration.
+
+## Save between sessions
+
+Model weights and setup caches go to **My Drive / Model Jutsu** by default. Use the same folder on the next run to reuse those files. Enable **Save workspace media** to keep uploads, settings, and exports in Drive too.
+
+When the workspace is idle, run **Finish saving to Google Drive** before deleting the runtime. Wait for the sync confirmation.
+
+## Source workflow
+
+[Model Jutsu.json](Model%20Jutsu.json) is the original ComfyUI workflow. The notebook installs the pinned [Model Jutsu custom nodes](https://github.com/ModelChief/ComfyUI-ModelJutsu) and [ComfyUI](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0).

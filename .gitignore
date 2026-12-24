@@ -1,0 +1,22 @@
+# Personal references and local media
+/Character 1 - Masha Replacement/
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# Runtime data and model weights
+/.venv/
+/models/
+/input/
+/output/
+*.safetensors
+*.ckpt
+*.part
+*.log
+
+# Local credentials and temporary files
+.env
+.env.*
+__pycache__/
+.ipynb_checkpoints/
