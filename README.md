@@ -11,7 +11,7 @@ Run the Model Jutsu character-swap workflow in a Google Colab notebook. The work
 3. Upload a source video and character photos, describe the swap, and click **Queue render**.
 4. Run **Render queued video** in the notebook and keep the notebook open while the cell runs. The workspace shows the same stage, elapsed time, render piece, and sampling progress.
 
-The first render downloads the required weights. The complete set takes about 60 GB of Google Drive space, and the runtime also needs enough local disk to stage the weights. A high-memory GPU runtime is recommended. For a quick check, try **480p · Draft** at a short duration.
+ComfyUI loads weights directly from Drive and downloads missing weights to the same folder. The complete set takes about 60 GB of Google Drive space. A high-memory GPU runtime is recommended. For a quick check, try **480p · Draft** at a short duration.
 
 The swap estimate appears once ComfyUI has enough timing data. It covers character-swap generation, with separate status for prompt preparation, face refinement, and export. A running notebook cell gives Colab an active render to track. Colab's limits on session length and compute units still apply. [Colab runtime limits](https://research.google.com/colaboratory/faq.html#resource-limits)
 
