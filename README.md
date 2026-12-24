@@ -1,10 +1,12 @@
 # Model Jutsu Colab
 
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PointerSoftware/model-jutsu-colab/blob/main/Model%20Jutsu%20Colab.ipynb)
+
 Run the Model Jutsu character-swap workflow in a Google Colab notebook. The workspace supports video and reference-photo uploads, Light and Dark themes, a separate browser tab, and MP4 exports.
 
 ## Run in Colab
 
-1. Open [Model Jutsu Colab in Colab](https://colab.research.google.com/github/PointerSoftware/model-jutsu-colab/blob/main/Model%20Jutsu%20Colab.ipynb). You can also download the [notebook](Model%20Jutsu%20Colab.ipynb) from GitHub and upload it in Colab.
+1. Click **Open in Colab** above. You can also download the [notebook](Model%20Jutsu%20Colab.ipynb) from GitHub and upload it in Colab.
 2. Select an NVIDIA GPU runtime and run **Launch Model Jutsu**. Authorize Google Drive when prompted.
 3. Upload a source video and photos for the characters you want to swap. Describe the swap and click **Render video**.
 
