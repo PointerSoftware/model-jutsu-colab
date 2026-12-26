@@ -17,7 +17,7 @@ The swap estimate appears once ComfyUI has enough timing data. It covers charact
 
 ## Save between sessions
 
-Model weights and setup caches go to **My Drive / Model Jutsu** by default. Use the same folder on the next run to reuse those files. The first successful setup saves ComfyUI's installed packages under `setup/environments` in Drive. Compatible runtimes use those packages directly. A runtime with a different Python ABI or incompatible base packages prepares its own cache. Enable **Save workspace media** to keep uploads, settings, and exports in Drive too.
+Model weights and setup caches go to **My Drive / Model Jutsu** by default. Use the same folder on the next run to reuse those files. The first successful setup saves a ComfyUI package archive under `setup/environments` in Drive. Compatible runtimes restore it to local disk before starting ComfyUI. Existing package caches are migrated automatically. A runtime with a different Python ABI or incompatible base packages prepares its own cache. Enable **Save workspace media** to keep uploads, settings, and exports in Drive too.
 
 When the workspace is idle, run **Finish saving to Google Drive** before deleting the runtime. Wait for the sync confirmation.
 
